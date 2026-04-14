@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Restaurant Management System</h1>
+    <p>Selvaganapathy | Coimbatore</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Menu</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Menu</h2>
+
+    <div class="menu">
+
+        <div class="item">
+            <h3>Pizza</h3>
+            <p>₹150</p>
+            <button onclick="addToCart('Pizza',150)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Burger</h3>
+            <p>₹100</p>
+            <button onclick="addToCart('Burger',100)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Pasta</h3>
+            <p>₹120</p>
+            <button onclick="addToCart('Pasta',120)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Juice</h3>
+            <p>₹80</p>
+            <button onclick="addToCart('Juice',80)">Add</button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Cart</h2>
+        <ul id="cartList"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+    </div>
+
+    <div class="contact">
+        <h2>Contact</h2>
+        <p>📞 6379448489</p>
+        <p>📧 selvaganapathy0109@gmail.com</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
